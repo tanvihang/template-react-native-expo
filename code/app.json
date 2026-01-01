@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "template_react_native_expo",
+    "slug": "template_react_native_expo",
+    "version": "1.0.0",
+    "plugins": [
+      "expo-router",
+      [
+        "@sentry/react-native/expo",
+        {
+          "url": "https://sentry.io/",
+          "project": "m43x2",
+          "organization": "angus-tan"
+        }
+      ]
+    ],
+    "scheme": "template_react_native_expo"
+  }
+}

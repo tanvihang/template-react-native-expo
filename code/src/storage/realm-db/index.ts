@@ -1,0 +1,1 @@
+export {realmSchema} from './realmInstance';
