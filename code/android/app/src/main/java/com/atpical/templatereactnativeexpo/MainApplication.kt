@@ -1,4 +1,4 @@
-package com.atpical.templatereactnative
+package com.atpical.templatereactnativeexpo
 
 import android.app.Application
 import android.content.res.Configuration

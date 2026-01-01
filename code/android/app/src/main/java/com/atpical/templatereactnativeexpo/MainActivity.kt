@@ -1,4 +1,4 @@
-package com.atpical.templatereactnative
+package com.atpical.templatereactnativeexpo
 
 import android.os.Build
 import android.os.Bundle

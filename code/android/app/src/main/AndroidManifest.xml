@@ -27,7 +27,9 @@
         <action android:name="android.intent.action.VIEW"/>
         <category android:name="android.intent.category.DEFAULT"/>
         <category android:name="android.intent.category.BROWSABLE"/>
+        <data android:scheme="template_react_native_expo"/>
         <data android:scheme="m43x2mobile"/>
+        <data android:scheme="templatereactnativeexpo"/>
       </intent-filter>
     </activity>
   </application>

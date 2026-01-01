@@ -5,7 +5,6 @@ export const Routes = {
     //* Auth
     //* Sign Up
     signUp: '/(auth)/signUp',
-    signUpOtp: '/(auth)/signUp/signUpOtp',
 
     //* Sign In
     signIn: '/(auth)/signIn',
@@ -25,10 +24,6 @@ export const Routes = {
     developerPlayground: '/(protected)/settings/developer-playground',
     errorPlayground: '/(protected)/settings/developer-playground/errorPlayground',
 
-    //* Gear
-    gearWiki: '/(protected)/(tabs)/gear/gearWiki',
-    gearDetail: '/(protected)/(tabs)/gear/detail/[id]',
-    gearItemWiki: '/(protected)/(tabs)/gear/[itemWiki]',
 
     //* Common
     language: '/language',

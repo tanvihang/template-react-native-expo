@@ -7,7 +7,7 @@
     <key>CFBundleDevelopmentRegion</key>
     <string>$(DEVELOPMENT_LANGUAGE)</string>
     <key>CFBundleDisplayName</key>
-    <string>template_react_native_expo</string>
+    <string> TRNE</string>
     <key>CFBundleExecutable</key>
     <string>$(EXECUTABLE_NAME)</string>
     <key>CFBundleIdentifier</key>
@@ -27,8 +27,8 @@
       <dict>
         <key>CFBundleURLSchemes</key>
         <array>
-          <string>m43x2mobile</string>
-          <string>com.atpical.m43x2mobile</string>
+          <string>templatereactnativeexpo</string>
+          <string>com.atpical.templatereactnativeexpo</string>
         </array>
       </dict>
     </array>

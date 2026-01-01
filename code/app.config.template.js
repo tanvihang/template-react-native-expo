@@ -31,8 +31,8 @@ const getApiConfig = () => {
 
 export default {
   expo: {
-    name: IS_DEV ? 'M43x2Mobile (DEV)' : IS_STAGING ? 'M43x2Mobile (STG)' : 'M43x2Mobile',
-    slug: 'M43x2Mobile',
+    name: IS_DEV ? ' TRNE (DEV)' : IS_STAGING ? ' TRNE (STG)' : ' TRNE',
+    slug: 'template_react_native_expo',
     version: '1.0.0',
     plugins: [
       'expo-router',
@@ -40,13 +40,13 @@ export default {
     experiments: {
       typedRoutes: true
     },
-    scheme: 'm43x2mobile',
+    scheme: 'templatereactnativeexpo',
     ios: {
-      "bundleIdentifier": "com.atpical.m43x2mobile",
+      "bundleIdentifier": "com.atpical.templatereactnativeexpo",
       "icon": "./assets/images/icon.png"
     },
     android: {
-      "package": "com.atpical.m43x2mobile",
+      "package": "com.atpical.templatereactnativeexpo",
       "icon": "./assets/images/icon.png"
     },
     extra: {

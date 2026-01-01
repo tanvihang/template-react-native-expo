@@ -4,7 +4,6 @@ import { useTheme } from "../../context/themeContext";
 import { ThemeType } from "../../types/others/themeType";
 import { FontSizes } from "../../constants/typography";
 import { SafeAreaView } from "react-native-safe-area-context";
-import WeatherComponent from "../../components/protected-components/home-components/WeatherComponent";
 import { scaleValues } from "../../constants";
 
 const HomeScreen = () => {
@@ -14,7 +13,7 @@ const HomeScreen = () => {
   return (
 
     <SafeAreaView style={styles.container}>
-      <WeatherComponent />
+
     </SafeAreaView>
   );
 };

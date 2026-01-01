@@ -9,7 +9,7 @@
         "@sentry/react-native/expo",
         {
           "url": "https://sentry.io/",
-          "project": "m43x2",
+          "project": "template_react_native_expo",
           "organization": "angus-tan"
         }
       ]
